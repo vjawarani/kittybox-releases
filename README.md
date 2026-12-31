@@ -1,5 +1,7 @@
 # Kittybox
 
+**First time? [How to open it on a Mac, Windows or Linux](https://vjawarani.github.io/kittybox-releases/)**
+
 A hand-drawn drum step sequencer with cats, for Mac, Windows and Linux. This page only holds test builds.
 
 **[Download the newest build](https://github.com/vjawarani/kittybox-releases/releases)**
